@@ -1,1 +1,0 @@
-This website it a little project I'm working on for my Minecraft server and will be receiving many updates before i make it a public website so you get to see behind the scenes. 
